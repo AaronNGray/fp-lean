@@ -12,7 +12,7 @@ package greeting {
 lean_lib Greeting
 
 @[default_target]
-lean_lib Aux
+lean_lib Auxilary
 
 @[default_target]
 lean_exe greeting {
